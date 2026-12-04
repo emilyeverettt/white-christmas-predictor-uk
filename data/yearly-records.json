@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "years": "1976-2025",
+    "temperature_unit": "degrees Celsius",
+    "snowfall_unit": "cm",
+    "white_christmas_definition": "Snow or sleet falling anywhere within the local-authority area on 25 December, UK local time.",
+    "note": "Null values are unknown. Location boundaries and data sources are not yet selected."
+  },
+  "records": [
+    {
+      "id": "inverness",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "inverness",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "glasgow",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "leeds",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "liverpool",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "birmingham",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "london",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "exeter",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "belfast",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "lincoln",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1976,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1977,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1978,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1979,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1980,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1981,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1982,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1983,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1984,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1985,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1986,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1987,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1988,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1989,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1990,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1991,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1992,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1993,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1994,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1995,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1996,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1997,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1998,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 1999,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2000,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2001,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2002,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2003,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2004,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2005,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2006,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2007,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2008,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2009,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2010,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2011,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2012,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2013,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2014,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2015,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2016,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2017,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2018,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2019,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2020,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2021,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2022,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2023,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2024,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    },
+    {
+      "id": "cardiff",
+      "year": 2025,
+      "dec_mean_temp": null,
+      "dec_min_temp": null,
+      "snowfall_dec": null,
+      "white_christmas": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "target": "ERA5 modelled snowfall > 0 cm on 25 December at the selected grid point",
+  "limitations": "Research proxy only; not observed snow or sleet across a city.",
+  "training_years": "1976-2015",
+  "test_years": "2016-2025",
+  "training_samples": 400,
+  "test_samples": 100,
+  "test_snow_events": 3,
+  "model_brier_score": 0.029378792369924165,
+  "training_frequency_baseline_probability": 0.0625,
+  "baseline_brier_score": 0.03015625,
+  "note": "Lower Brier score is better. A single time split does not establish calibration.",
+  "saved_model_training_years": "1976-2025"
+}

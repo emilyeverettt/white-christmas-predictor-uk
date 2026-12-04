@@ -161,6 +161,23 @@ body {
 .timeline text { fill: var(--muted); font-size: 12px; }
 .timeline .val { fill: var(--text); font-weight: 700; }
 
+.update-note { margin: 0 0 1rem; color: var(--muted); font-size: .85rem; }
+.update-log { list-style: none; margin: 0; padding: 0; }
+.update-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.update-description { margin: 0; font-weight: 600; }
+.update-age { color: var(--muted); font-size: .85rem; font-weight: 400; }
+.update-location { margin: .25rem 0 0; color: var(--muted); font-size: .85rem; }
+.update-entry a { color: var(--accent); overflow-wrap: anywhere; }
+.update-entry a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
 @media (max-width: 500px) {
   .site-header { padding: 1.25rem 1rem; }
   .site-header-inner { align-items: flex-start; flex-direction: column; }

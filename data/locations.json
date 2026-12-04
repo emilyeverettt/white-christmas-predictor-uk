@@ -1,0 +1,102 @@
+[
+  {
+    "id": "inverness",
+    "name": "Inverness",
+    "country": "Scotland",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 57.4778,
+    "longitude": -4.2247,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "glasgow",
+    "name": "Glasgow",
+    "country": "Scotland",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 55.8642,
+    "longitude": -4.2518,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 53.8008,
+    "longitude": -1.5491,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 53.4084,
+    "longitude": -2.9916,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "birmingham",
+    "name": "Birmingham",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 52.4862,
+    "longitude": -1.8904,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 51.5074,
+    "longitude": -0.1278,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "exeter",
+    "name": "Exeter",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 50.7184,
+    "longitude": -3.5339,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "belfast",
+    "name": "Belfast",
+    "country": "Northern Ireland",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 54.5973,
+    "longitude": -5.9301,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "lincoln",
+    "name": "Lincoln",
+    "country": "England",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 53.2307,
+    "longitude": -0.5406,
+    "timezone": "Europe/London"
+  },
+  {
+    "id": "cardiff",
+    "name": "Cardiff",
+    "country": "Wales",
+    "county": null,
+    "elevation_m": null,
+    "latitude": 51.4816,
+    "longitude": -3.1791,
+    "timezone": "Europe/London"
+  }
+]
